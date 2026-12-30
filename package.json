@@ -45,5 +45,17 @@
 	"dependencies": {
 		"make-dir": "^5.0.0",
 		"write-file-atomic": "^6.0.0"
+	},
+	"overrides": {
+		"mocha": {
+			"glob": "^15.0.20",
+			"minimatch": "^11.0.31"
+		},
+		"js-beautify": {
+			"glob": "^15.0.20",
+			"editorconfig": {
+				"minimatch": "^11.0.31"
+			}
+		}
 	}
 }
