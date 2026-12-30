@@ -1,6 +1,6 @@
 {
 	"name": "umd-util",
-	"version": "3.0.0",
+	"version": "3.1.0",
 	"description": "Export JavaScript files in UMD (Universal Module Definition) format.",
 	"type": "module",
 	"main": "index.mjs",
