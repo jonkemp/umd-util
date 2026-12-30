@@ -73,7 +73,7 @@ const buildFileTemplateData = (filepath, options) => {
 
 const umdify = async (src, opts) => {
 	const options = { ...defaultOptions, ...opts };
-	let text = '';
+	let text;
 
 	if (options.templateName) {
 		text = options.templateName;
@@ -102,7 +102,7 @@ const umdify = async (src, opts) => {
 
 const umdifySync = (src, opts) => {
 	const options = { ...defaultOptions, ...opts };
-	let text = '';
+	let text;
 
 	if (options.templateName) {
 		text = options.templateName;
