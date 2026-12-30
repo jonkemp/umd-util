@@ -35,7 +35,7 @@
 	"homepage": "https://github.com/jonkemp/umd-util#readme",
 	"devDependencies": {
 		"@babel/eslint-parser": "^7.26.5",
-		"@eslint/js": "^9.19.0",
+		"@eslint/js": "^10.0.1",
 		"eslint": "^9.19.0",
 		"globals": "^15.14.0",
 		"js-beautify": "^2.0.3",
