@@ -43,7 +43,7 @@
 	},
 	"dependencies": {
 		"make-dir": "^5.1.0",
-		"write-file-atomic": "^6.0.0"
+		"write-file-atomic": "^8.0.0"
 	},
 	"overrides": {
 		"mocha": {
